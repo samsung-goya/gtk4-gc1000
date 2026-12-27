@@ -19,6 +19,7 @@ You need:
 
 - an SM-T110 with [Nura](https://nura.eco) (postmarketOS) 26.12 and Phosh, 32-bit (`armv7`)
 - [our kernel](https://github.com/samsung-goya/android_kernel_samsung_goyawifi), with `etnaviv` and the display driver
+- for video, the firmware of the video chip as `/lib/firmware/v4l-coda7542-pxa988.bin`; without it the CPU decodes
 - GTK 4.24.2, which is what Nura 26.12 has: `apk list -I gtk4.0`
 
 On the tablet:
